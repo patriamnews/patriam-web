@@ -71,6 +71,7 @@ const menuBoletin = (base, bol) => ({
     { texto: 'Actualidad', externo: base + 'noticias', desc: 'Noticias con resumen y comentario', icono: 'periodico' },
     { texto: 'Historia', externo: base + 'historia', desc: 'Episodios que forjaron España', icono: 'libro' },
     { texto: 'Sociedad', externo: base + 'sociedad', desc: 'Cómo vivimos y cómo vivíamos', icono: 'pluma' },
+    { texto: 'Universitas', externo: base + 'universitas', desc: 'Formación: lecciones y cursos', icono: 'libro' },
     { texto: 'Criterio', externo: base + 'criterio', desc: 'Análisis, podcasts, libros y películas', icono: 'estrella' },
     { texto: 'Iniciativas', externo: base + 'iniciativas', desc: 'Agenda y convocatorias', icono: 'bandera' },
     { texto: 'Boletines', externo: base + 'boletines', desc: 'Todos los números', icono: 'periodico' },

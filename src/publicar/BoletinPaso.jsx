@@ -15,7 +15,7 @@ import ArchivoBoletin from './ArchivoBoletin'
 import CalendarioBoletin from './CalendarioBoletin'
 import Telefonos from './Telefonos'
 
-const SECCIONES = ['Actualidad', 'Historia', 'Sociedad', 'Análisis']
+const SECCIONES = ['Actualidad', 'Historia', 'Sociedad', 'Análisis', 'Universitas']
 const TIPOS_REC = [['Podcast', 'Podcast'], ['Vídeo', 'Vídeo o documental'], ['Libro', 'Libro'], ['Película', 'Película']]
 const QUE = {
   noticia: { titulo: 'Una noticia', texto: 'Pega el enlace de la noticia: el titular, el resumen y la foto se rellenan solos.', icono: '📰' },

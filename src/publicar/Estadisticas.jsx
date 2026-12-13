@@ -11,7 +11,7 @@ function pagina(r) {
   r = String(r || '#/')
   if (r === '#/' || r === '/') return 'Portada del boletín'
   const [, sec, id] = r.split('/')
-  const N = { noticias: 'Actualidad', historia: 'Historia', sociedad: 'Sociedad', criterio: 'Criterio', analisis: 'Análisis', podcasts: 'Podcasts y vídeos', libros: 'Libros', peliculas: 'Películas', colaboraciones: 'Quién es quién', colaboracion: 'Colaboración', iniciativas: 'Iniciativas', boletines: 'Boletines anteriores', boletin: 'Boletín', editorial: 'Editorial', ver: 'Recomendación', leer: 'Noticia', suscribirse: 'Suscripción', al: 'Al momento' }
+  const N = { noticias: 'Actualidad', historia: 'Historia', sociedad: 'Sociedad', criterio: 'Criterio', analisis: 'Análisis', universitas: 'Universitas', podcasts: 'Podcasts y vídeos', libros: 'Libros', peliculas: 'Películas', colaboraciones: 'Quién es quién', colaboracion: 'Colaboración', iniciativas: 'Iniciativas', boletines: 'Boletines anteriores', boletin: 'Boletín', editorial: 'Editorial', ver: 'Recomendación', leer: 'Noticia', suscribirse: 'Suscripción', al: 'Al momento' }
   return (N[sec] || sec || r) + (id ? ' · ' + decodeURIComponent(id) : '')
 }
 
